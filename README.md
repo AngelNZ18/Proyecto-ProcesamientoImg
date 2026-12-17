@@ -40,3 +40,7 @@ Este proyecto fue desarrollado con fines educativos como parte de la formación 
 El código del proyecto se distribuye bajo la **GNU General Public License v3.0 (GPL-3.0)**. Consulta el archivo [LICENSE](LICENSE) para conocer los términos y condiciones aplicables.
 
 Los recursos de terceros, en su caso, están sujetos a sus respectivas licencias y derechos de autor.
+
+---
+
+**Universidad Panamericana · Proyecto académico · 2025**
