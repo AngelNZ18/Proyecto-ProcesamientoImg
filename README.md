@@ -43,4 +43,4 @@ Los recursos de terceros, en su caso, están sujetos a sus respectivas licencias
 
 ---
 
-**Universidad Panamericana · Proyecto académico · 2025**
+**Universidad Panamericana · Proyecto académico · 2024**
